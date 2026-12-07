@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>План на неделю · 14–20 декабря 2026</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="planner">
+    <header class="week-header">
+      <h1>План на неделю</h1>
+      <p class="week-date"><time datetime="2026-12-14">14</time>–<time datetime="2026-12-20">20 декабря</time> <span>2026</span></p>
+    </header>
+
+    <table id="schedule" aria-label="Расписание с 14 по 20 декабря 2026 года">
+      <colgroup><col class="time-col"><col><col class="tag-col"></colgroup>
+      <thead><tr><th scope="col">Время</th><th scope="col">Дело</th><th scope="col">Пометка</th></tr></thead>
+    </table>
+
+    <section class="priorities" aria-labelledby="priorities-title">
+      <h2 id="priorities-title">Главное на неделю</h2>
+      <ul>
+        <li>В ОЭК сверить показатели и передать недельную сводку.</li>
+        <li>В понедельник выделить час на учёбу по вайб-кодингу.</li>
+        <li>Оставить среду вечером для тишины.</li>
+      </ul>
+    </section>
+
+    <div class="bottom-blocks">
+      <section class="moon-block" aria-labelledby="moon-title">
+        <h2 id="moon-title">Для Луны</h2>
+        <dl>
+          <div><dt>Кормление</dt><dd>Привычный корм утром и вечером, свежая вода.</dd></div>
+          <div><dt>Лоток</dt><dd>Убирать ежедневно. В субботу полностью сменить наполнитель.</dd></div>
+          <div><dt>Игра</dt><dd>Короткая игра в её темпе. В субботу — длинная, с паузами.</dd></div>
+          <div><dt>Вечерний ритуал</dt><dd>Приглушить электрический свет и дать Луне спокойно устроиться на своём месте.</dd></div>
+        </dl>
+      </section>
+
+      <section class="personal-block" aria-labelledby="personal-title">
+        <h2 id="personal-title">Моё</h2>
+        <div id="personal-lines"></div>
+      </section>
+    </div>
+    <p class="storage-status" id="storage-status" role="status" hidden></p>
+  </main>
+</body>
+</html>
